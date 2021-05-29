@@ -24,3 +24,18 @@ A tech geek is interested in automating the cleaning task at home and looking fo
 |10.|Do you want a start button on the  machine or you want an application on the mobile to control the machine?|No, I want a start button on the device.|Function|
 |11.|Should the machine be portable or  fixed?|The machine should be portable|Objective|
 
+### TASK B2-OUESTION AND ANSWERS
+|SL.NO|OUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
+|-----|---------|-------|----------------------------|
+|1.|How do you get to know that machine has wiped the surface?|The machine should give an alert message after wiping the surface.|Function|
+|2.|What should be the size and weight of the machine?|The machine should be miniaturized as much as possible and it should weigh less than 100 grams.|Constraint|
+|3.|How much can you pay for the machine?|The cost of the machine should not exceed more than 1500.|Constraint|
+|4.|Should the machine be automatic or manual?|The machine should be semi automatic.|Objective|
+|5.|. How should the machine be made up of?|The machine should be made up of non-toxic material.|Constraint|
+|6.|Which surfaces should the machine wipe?|The machine should wipe mobile screens, glass surfaces etc.|Objective|
+|7.|How long do you wish the machine to function continuously?|The machine should function for 1 hour continuously.|Function|
+|8.| How should the machine be?|The machine should be compact, lightweight, I.e should not exceed 50 grams  user friendly, durable with low maintenance cost and all parts must be detachable so that it is easy to clean.|Objective|
+|9.|How many surfaces should the machine wipe simultaneously?|The machine should wipe one surface at a time.|Constraint|
+|10.|What are the other features you desire in the machine?|The machine should have an ON/OFF switch. It should stop wiping if any error is identified in the wiping process. It should have an LCD display  and it should indicate how many surfaces have been wiped in a day. Wiping is done clean and neatly|Function|
+
+
