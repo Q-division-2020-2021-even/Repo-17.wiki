@@ -7,10 +7,7 @@ ROLL NO : 1739
 |02]|https://www.amazon.in/Gladwell-Gecko-Robot-Window-Cleaner/dp/B07FXY42MH|This machine uses AI technology to detect the edges and clean the entire glass.It uses antifall technology so that the device does not fall. We need to install a app that controls the movement of the machine. There are washable microfibre pads attached at the bottom of the device. When the machine moves the pads attached at the bottom start wiping the entire glass. It consists of LED indicators, Buzzer, Safety rope hole, Air vent, Power jack, Power switch, Safety rope hole and bottom light|Motors Safety rope microfibre pads|Ledindicators Buzzer Powerjack Powerswitch Batteries|
 
 
-NAME: SWAROOP JARTARGHAR
-ROLL NO: 1734
 
-|SL.NO|
 
 
 
