@@ -38,4 +38,36 @@ A tech geek is interested in automating the cleaning task at home and looking fo
 |9.|How many surfaces should the machine wipe simultaneously?|The machine should wipe one surface at a time.|Constraint|
 |10.|What are the other features you desire in the machine?|The machine should have an ON/OFF switch. It should stop wiping if any error is identified in the wiping process. It should have an LCD display  and it should indicate how many surfaces have been wiped in a day. Wiping is done clean and neatly|Function|
 
+### TASK-C IDENTIFYING CLIENTS OBJECTIVES
+|SL.NO|LIST OF OBJECTIVES|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
+|-----|------------------|---------|----------------------------------|
+|1.|The machine should wipe mobile and laptop screens|Students and clients|Common|
+|2.|The machine should be compact|Students and clients|Unique|
+|3.|The machine should clean atleast 10 screens once it is fully charged|The client|Unique|
+|4.|The machine has to be portable|The client|Common|
+|5.|wiping pads must have any of the best material available|Client|Unique|
+|6.|The machine should be semi automatic|Students and Clients|Common|
 
+### TASK-D IDENTIFYING CLIENTS CONSTRAINTS
+|SL.NO|LIST OF CONSTRAINTS|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
+|-----|-------------------|---------|----------------------------------|
+|1.|The price should not exceed 1500Rs.|Students and clients|Common|
+|2.|The machine should be light in weight so that it does not damage the screen i.e, it should not exceed 50 gms|Students and clients|Common|
+|3.|For an average smartphone screen the machine should take upto one one minute to clean the entire screen|The client|Unique|
+|4.|The size of the screen should be atleast half of the size of an average smartphone|The client|Unique|
+|5.|The machine should wipe one surface at a time|Students and clients|Common|
+
+### TASK-E IDENTIFYING CLIENTS FUNCTIONS
+|SL.NO|LIST OF FUNCTIONS|USER NAME|WRITE(COMMON/UNIQUE/CONTRADICTORY)|
+|-----|-----------------|---------|----------------------------------|
+|1.|I want a machine which I only need to place it on the screen and when I turn it on it should automatically wipe and clean the entire screen|Students and clients|Common|
+|2.|There should be a beep when the screen is completely cleaned|The client|Unique|
+|3.|I want a start button on the device|Students and clients|Common|
+|4.|The machine should stop wiping if ay error is identified in the wiping process|Students|Unique|
+|5.|The machine should function for 1 hour continously|Students and Clients|Common|
+|6.|The machine should be indicate how many surfaces have been wiped in a day|Students|Unique|
+
+### TASK F-PROBLEM DEFINITION
+Design a semiautomatic wiping machine to clean the mobile screens.The machine should be light in weight and the cost should not exceed 1500Rs. The size of the machine should not exceed 0.55ft*0.35ft*0.3ft.
+The machine should be chargable and has to clean atleast 5 screens once charged also it should not take more than one minute to clean one entire screen.
+The machine has to be portable and should contain wiping solution and the soultion has to be refilled after cleaning atleast 20 screens. It should also contain a buzzer indicating the completion of the wiping process.
