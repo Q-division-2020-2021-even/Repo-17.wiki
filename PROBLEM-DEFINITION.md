@@ -70,4 +70,4 @@ A tech geek is interested in automating the cleaning task at home and looking fo
 ### TASK F-PROBLEM DEFINITION
 Design a semiautomatic wiping machine to clean the mobile screens.The machine should be light in weight and the cost should not exceed 1500Rs. The size of the machine should not exceed 0.55ft*0.35ft*0.3ft.
 The machine should be chargable and has to clean atleast 5 screens once charged also it should not take more than one minute to clean one entire screen.
-The machine has to be portable and should contain wiping solution and the soultion has to be refilled after cleaning atleast 20 screens. It should also contain a buzzer indicating the completion of the wiping process.
+The machine has to be portable and should contain wiping solution and the solution has to be refilled after cleaning at least 20 screens. It should also contain a buzzer indicating the completion of the wiping process.
