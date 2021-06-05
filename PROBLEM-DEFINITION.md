@@ -12,12 +12,12 @@ A tech geek is interested in automating the cleaning task at home and looking fo
 ### TASK B1-QUESTION AND ANSWERS
 |SL.NO|OUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|---------|-------|-----------------------------|
-|1.|What should the device exactly do?|The device should automatically wipe and clean the screen |Function|
+|1.|What should the machine exactly do?|The machine should clean the mobile screen |Function|
 |2.|What should be the maximum cost of the machine?|The price should not exceed 1500Rs.|Constraint|
-|3.|What must be the maximum battery life of the machine?|The machine should clean atleast 10 screens once it is fully charged.| Objective|
-|4.|What must be the weight of the  machine?|The machine should be light in weight so that it does not damage the screen i.e it should not exceed 50 gms.|Constraint|
-|5.|Which surfaces should the machine wipe or clean?|The machine should wipe mobile and laptop screens.| Objective|
-|6.|Do you need a sensor which beeps when the screen is completely cleaned?|Yes, there should be a beep when the screen is completely cleaned..| Function|
+|3.|What must be the maximum battery life of the machine?|The machine should clean atleast 5 screens once it is fully charged.| Objective|
+|4.|What must be the weight of the  machine?|The machine should be light in weight|Constraint|
+|5.|What should be the maximum time the device should take to complete the cleaning of  one entire screen?|For an average smartphone screen the machine should not  take more than  one minute to clean the entire screen| Constrain|
+|6.|.Do you need any indication after the cleaning process is done|Yes there should be an indication after the completion of the cleaning process|Function|
 |7.|Should the wiping material be detachable?|The wiping material has to be detachable |Constraint|
 |8.|Where should the machine be placed?|The machine should be placed on a table beside the mobile.| Objective|
 |9.|What should be the size of the machine?|The size of the machine should not exceed 0.55ft0.35ft0.3ft.|Constraint|
