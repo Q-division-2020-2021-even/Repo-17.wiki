@@ -25,3 +25,9 @@
 |3.|Store the wiping solution|Plastic containers|Bottle|Tubes|
 |4.|Applying the solution on the screen|Sprinkler|pipe|spray|
 |5.|Indicate after complition|Beep|sensor|LED light|
+|6.|Accept input from the user|Push button switch|Toggle switch|double pole single throw switch (dpst)|
+|7.|Cleaning solution|	
+		
+
+	
+|
