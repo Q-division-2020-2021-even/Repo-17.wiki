@@ -54,6 +54,17 @@
 
 
 ### DESIGN 3
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-13%20at%205.09.05%20PM.jpeg)
+| Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
+|-------|----------------------------------|
+|01.|wiping pads/sponges are used for cleaning the mobile|
+|02.|particular mobile solutions suitable for the mobile are used to clean the mobile|
+|03.|holders like clamps can be used for the mobile to be placed properly and to get the grip|
+|04.|stands are used for the support for the machine to be placed on the table|
+|05.|solution droppers like sprayers or sprinklers are used to drop on the mobile|
+|06.|things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
+
+
 
  
 
