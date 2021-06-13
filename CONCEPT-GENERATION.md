@@ -1,4 +1,4 @@
-### IDENTIFYING FUNCTIONS
+## IDENTIFYING FUNCTIONS
 |FUNCTION FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |------------------------------|----------------------------------|
 |Cleaning mobile screens|Wiping screens|
@@ -9,7 +9,7 @@
 |Indicate after completion|Movement of cleaning material|
 |Attachable and detachable|Receiving input from source|
 
-### FUNCTION TREE
+## FUNCTION TREE
 |CLEANING COMPONENTS|INDICATION|HOLDING|FEATURES TO BE ADDED|
 |-------------------|----------|-------|--------------------|
 |Wiping material|Sense mobile phone|Hold mobile|Movement of cleaning material|
@@ -17,7 +17,7 @@
 |Applying solution on screen||Place the machine on table|Accept input from source|
 |||Do not destruct the screen|User friendly|
 
-### Morphological chart
+## Morphological chart
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | 
 |-------|-----------|--------|--------|--------|
 |1.|Hold the machine|clamp| rubbers|Holder|
@@ -30,7 +30,14 @@
 |8.|Movement of material|DC motor|Servo motor||
 |9.|Wping material|Wiper|Wiping pads|Sponge|
 		
+## CONCEPTS
 
-	
-|
+### DESIGN 1
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Picture1.jpg)
+| Sl No | INTERPRETING ABOUT DESIGN MODULE 1| 
+|-------|----------------------------------|
+|01|DC Motor is used for movement of wiping material|
+|02|Wiping material is used for wiping machine|
+
+
+
