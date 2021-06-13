@@ -51,5 +51,9 @@
 |02.|Grips are used to hold machine|
 |03.|Wipers used to wipe the screen|
 |04.|Vaccum rubbers which holds the mobile|
+
+
+### DESIGN 3
+
  
 
