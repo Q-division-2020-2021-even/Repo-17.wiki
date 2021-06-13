@@ -17,4 +17,6 @@
 |Applying solution on screen||Place the machine on table|Accept input from source|
 |||Do not destruct the screen|User friendly|
 
+### Morphological chart
+
 
