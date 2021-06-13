@@ -3,7 +3,7 @@
 |------------------------------|----------------------------------|
 |Cleaning mobile screens|Wiping screens|
 |Hold mobile|Applying solution on screen|
-||Cleaning solution|Accept input from the user|
+|Cleaning solution|Accept input from the user|
 |Sense mobile phone|Do not destruct the screen|
 |Place the machine on table|Wiping material|
 |Indicate after completion|Movement of cleaning material|
