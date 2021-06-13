@@ -1,3 +1,5 @@
+# PUGH CHART
+
 ### ASSIGNING WEIGHTS OF OBJECTS
 |OBJECTIVES|WEIGHTS|
 |----------|-------|
