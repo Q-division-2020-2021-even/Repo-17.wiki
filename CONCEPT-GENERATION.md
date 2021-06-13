@@ -20,7 +20,7 @@
 ### Morphological chart
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | 
 |-------|-----------|--------|--------|--------|
-|1.|Hold Mobile|clamps|Vaccum rubbers|Holder|
+|1.|Hold the machine|clamp| rubbers|Holder|
 |2.|Place the machine on the  table|Stand|Rubber grips|
 |3.|Store the wiping solution|Plastic containers|Bottle|Tubes|
 |4.|Applying the solution on the screen|Sprinkler|pipe|spray|
