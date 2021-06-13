@@ -45,5 +45,11 @@
 ### DESIGN 2
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-13%20at%205.02.56%20PM.jpeg)
 
-
+| Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
+|-------|----------------------------------|
+|01.|Tubes are used to store the solution|
+|02.|Grips are used to hold machine|
+|03.|Wipers used to wipe the screen|
+|04.|Vaccum rubbers which holds the mobile|
+ 
 
