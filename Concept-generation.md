@@ -1,12 +1,20 @@
 ### IDENTIFYING FUNCTIONS
 |FUNCTION FROM USER PERSPECTIVE|FUNCTION FROM DESIGNER PERSPECTIVE|
 |------------------------------|----------------------------------|
-|1.Cleaning mobile screens|Wiping screens|
-|2.Hold mobile|Applying solution on screen|
-|3.Cleaning solution|Accept input from the user|
-|4.Sense mobile phone|Do not destruct the screen|
-|5.Place the machine on table|Wiping material|
-|6.Indicate after completion|Movement of cleaning material|
-|7.Attachable and detachable|Receiving input from source|
+|Cleaning mobile screens|Wiping screens|
+|Hold mobile|Applying solution on screen|
+||Cleaning solution|Accept input from the user|
+|Sense mobile phone|Do not destruct the screen|
+|Place the machine on table|Wiping material|
+|Indicate after completion|Movement of cleaning material|
+|Attachable and detachable|Receiving input from source|
+
+### FUNCTION TREE
+|CLEANING COMPONENTS|INDICATION|HOLDING|FEATURES TO BE ADDED|
+|-------------------|----------|-------|--------------------|
+|Wiping material|Sense mobile phone|Hold mobile|Movement of cleaning material|
+|Cleaning solution|Indicate after completion|Attachable and detachable|Accept input from user|
+|Applying solution on screen||Place the machine on table|Accept input from source|
+|||Do not destruct the screen|User friendly|
 
 
