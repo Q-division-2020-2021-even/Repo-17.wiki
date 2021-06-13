@@ -21,4 +21,7 @@
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | 
 |-------|-----------|--------|--------|--------|
 |1.|Hold Mobile|clamps|Vaccum rubbers|Holder|
-|2.|Place the machine on the  table|Stand|
+|2.|Place the machine on the  table|Stand|Rubber grips|
+|3.|Store the wiping solution|Plastic containers|Bottle|Tubes|
+|4.|Applying the solution on the screen|Sprinkler|pipe|spray|
+|5.|Indicate after complition|Beep|sensor|LED light|
