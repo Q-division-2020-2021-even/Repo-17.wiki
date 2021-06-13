@@ -26,7 +26,9 @@
 |4.|Applying the solution on the screen|Sprinkler|pipe|spray|
 |5.|Indicate after complition|Beep|sensor|LED light|
 |6.|Accept input from the user|Push button switch|Toggle switch|double pole single throw switch (dpst)|
-|7.|Cleaning solution|	
+|7.|Cleaning solution|Clean water|Water mixed with shampoo|Ethanol|
+|8.|Movement of material|DC motor|Servo motor||
+|9.|Wping material|Wiper|Wiping pads|Sponge|
 		
 
 	
