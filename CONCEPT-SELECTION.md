@@ -30,7 +30,7 @@
 |2|Safety|18|Safe as datum|
 ||Portability|6|Device is not attached to the table so it can be moved.|
 ||Cost|7|It is cost efficient|
-||User friendly|-8||
+||User friendly|-8|Not soo user friendly compared to other means|
 ||Size|-5|Usage of this container and other components make the device big in size.|
 |3|Safety|-9|Vacuum rubbers are least safer compared to other means|
 ||Portability|7|The device can be placed from one place to another easily|
