@@ -38,6 +38,9 @@
 |-------|----------------------------------|
 |01|DC Motor is used for movement of wiping material|
 |02|Wiping material is used for wiping machine|
+|03|Sprinkler is used to apply cleaning solution on screen|
+|04|Bottle is used to store the cleaning solution|
+|05|Holder is used to hold the mobile |
 
 
 
