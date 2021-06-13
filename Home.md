@@ -1,6 +1,8 @@
              
-  # Course Project : Wiping Machine.
-# GUIDE NAME : SANJEEV K
+ # ENGINEERING EXPLORATION
+ 
+ ### COURSE PROJECT : WIPING MACHINE
+ ### GUIDE NAME : SANJEEV K
 |ROLL NO | NAME|USN NO | PHONE NO|EMAIL |  
 |--------|-----|-------|---------|------|
 |1739|Samyukth M|01fe20bec317|8073055631|01fe20bec317@kletech.ac.in|
