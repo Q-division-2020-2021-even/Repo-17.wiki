@@ -64,6 +64,16 @@
 |05.|solution droppers like sprayers or sprinklers are used to drop on the mobile|
 |06.|things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
 
+### DESIGN 4
+<a href="https://ibb.co/TTctQhG"><img src="https://i.ibb.co/Mhn7zNH/Whats-App-Image-2021-06-14-at-1-52-09-PM.jpg" alt="Whats-App-Image-2021-06-14-at-1-52-09-PM" border="0"></a>
+|SL.NO|INTREPRETING ABOUT DESIGN MODULE 2|
+|-----|----------------------------------|
+|1.|Aerosol is used to spray the cleaning solution on the screen|
+|2.| Magnetic stand is used to hold the phone|
+|3.|Cleaning pads are used for wiping the screen|
+|4.|rollers are used for the easy of rolling over the Device and cleaning it|
+|5.|Automatic operating space has buttons to give instructions to the machine|
+|6.|it has inbuilt space to store the cleaning solution|
 
 
  
