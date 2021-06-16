@@ -47,7 +47,7 @@
 |07|It is battery driven|
 ### DESIGN 2
 
-
+![https://user-images.githubusercontent.com/83581341/122186360-99ccd700-ceab-11eb-9708-e3bd814a5a72.jpeg](https://user-images.githubusercontent.com/83581341/122186360-99ccd700-ceab-11eb-9708-e3bd814a5a72.jpeg)
 
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
