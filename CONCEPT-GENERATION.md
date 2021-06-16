@@ -53,6 +53,10 @@
 |02.|Grips are used to hold machine|
 |03.|Wipers used to wipe the screen|
 |04.|Vaccum rubbers which holds the mobile|
+|05.|The pinion gear connects to the steering shaft so that the gear will spin and move the rack when the steering wheel turns|
+|06.|A slider-crank is a four-bar linkage that has a crank that rotates coupled to a slider that the moves along a straight line|
+|07.|container which stores the waste particals|
+|08.|Battery which supply power to the machine|
 
 
 ### DESIGN 3
