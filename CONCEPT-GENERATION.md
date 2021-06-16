@@ -34,7 +34,8 @@
 ## CONCEPTS
 
 ### DESIGN 1
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Picture1.jpg)
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/image0.jpeg)
+
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 1| 
 |-------|----------------------------------|
 |01|DC Motor is used for movement of wiping material|
@@ -66,7 +67,7 @@
 |06.|things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
 
 ### DESIGN 4
-<a href="https://ibb.co/TTctQhG"><img src="https://i.ibb.co/Mhn7zNH/Whats-App-Image-2021-06-14-at-1-52-09-PM.jpg" alt="Whats-App-Image-2021-06-14-at-1-52-09-PM" border="0"></a>
+
 |SL.NO|INTREPRETING ABOUT DESIGN MODULE 2|
 |-----|----------------------------------|
 |1.|Aerosol is used to spray the cleaning solution on the screen|
