@@ -63,23 +63,23 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-13%20at%205.09.05%20PM.jpeg)
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
-|01.|wiping pads/sponges are used for cleaning the mobile|
-|02.|particular mobile solutions suitable for the mobile are used to clean the mobile|
-|03.|holders like clamps can be used for the mobile to be placed properly and to get the grip|
-|04.|stands are used for the support for the machine to be placed on the table|
-|05.|solution droppers like sprayers or sprinklers are used to drop on the mobile|
-|06.|things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
+|01.|Wiping pads/sponges are used for cleaning the mobile|
+|02.|Particular mobile solutions suitable for the mobile are used to clean the mobile|
+|03.|Holders like clamps can be used for the mobile to be placed properly and to get the grip|
+|04.|Stands are used for the support for the machine to be placed on the table|
+|05.|Solution droppers like sprayers or sprinklers are used to drop on the mobile|
+|06.|Things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
 
 ### DESIGN 4
 
 |SL.NO|INTREPRETING ABOUT DESIGN MODULE 2|
 |-----|----------------------------------|
-|1.|Aerosol is used to spray the cleaning solution on the screen|
-|2.| Magnetic stand is used to hold the phone|
-|3.|Cleaning pads are used for wiping the screen|
-|4.|rollers are used for the easy of rolling over the Device and cleaning it|
-|5.|Automatic operating space has buttons to give instructions to the machine|
-|6.|it has inbuilt space to store the cleaning solution|
+|1.|Rolling brushes are used to roll over the surface and clean it|
+|2.|Sensors are to sense the screen so that it does not not fall out of the screen|
+|3.|Driving wheels is used for the movement of the device|
+|4.|Charging contacts are for charging the device|
+|5.|Side brushes are for cleaning|
+
 
 
  
