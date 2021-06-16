@@ -47,7 +47,7 @@
 |07|It is battery driven|
 ### DESIGN 2
 
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%201.23.58%20PM.jpeg)
+
 
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
