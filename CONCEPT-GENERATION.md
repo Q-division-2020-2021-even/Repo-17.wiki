@@ -61,8 +61,7 @@
 
 
 ### DESIGN 3
-![https://user-images.githubusercontent.com/83581341/122183501-ea8f0080-cea8-11eb-9121-54a22cf38d75.jpeg](https://user-images.githubusercontent.com/83581341/122183501-ea8f0080-cea8-11eb-9121-54a22cf38d75.jpeg)
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-13%20at%205.09.05%20PM.jpeg)
+![https://user-images.githubusercontent.com/83581341/122184316-bb2cc380-cea9-11eb-94ea-a3cf9b80f1b0.jpeg](https://user-images.githubusercontent.com/83581341/122184316-bb2cc380-cea9-11eb-94ea-a3cf9b80f1b0.jpeg)
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
 |01.|Wiping pads/sponges are used for cleaning the mobile|
@@ -73,7 +72,7 @@
 |06.|Things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
 
 ### DESIGN 4
-![https://user-images.githubusercontent.com/83581341/122183782-32ae2300-cea9-11eb-8875-8ada60fdce86.jpeg](https://user-images.githubusercontent.com/83581341/122183782-32ae2300-cea9-11eb-8875-8ada60fdce86.jpeg)
+
 |SL.NO|INTREPRETING ABOUT DESIGN MODULE 2|
 |-----|----------------------------------|
 |1.|Rolling brushes are used to roll over the surface and clean it|
