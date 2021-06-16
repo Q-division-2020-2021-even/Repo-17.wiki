@@ -10,12 +10,13 @@
 |Attachable and detachable|Receiving input from source|
 
 ## FUNCTION TREE
-|CLEANING COMPONENTS|INDICATION|HOLDING|FEATURES TO BE ADDED|
+|WORKING OF CLEANING COMPONENTS|INDICATION|HOLDING|RECEIVING USERS INPUTS|
 |-------------------|----------|-------|--------------------|
-|Wiping material|Sense mobile phone|Hold mobile|Movement of cleaning material|
-|Cleaning solution|Indicate after completion|Attachable and detachable|Accept input from user|
-|Applying solution on screen||Place the machine on table|Accept input from source|
-|||Do not destruct the screen|User friendly|
+|Wiping material|Sense mobile phone|Hold mobile|Attachable and detachable|Accept input from user|
+|Applying solution on screen|Indicate after completion|Place the machine on table|Accept input from source|
+|Movement of cleaning material||Do not destruct the screen|User friendly|
+|||Cleaning solution|
+
 
 ## Morphological chart
 | Sl No | Functions | Mean 1 | Mean 2 | Mean 3 | 
