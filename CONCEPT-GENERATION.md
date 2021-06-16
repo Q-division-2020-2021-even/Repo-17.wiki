@@ -45,7 +45,7 @@
 |05|Holder is used to hold the mobile |
 
 ### DESIGN 2
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-13%20at%205.02.56%20PM.jpeg)
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/image0.jpeg)
 
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
