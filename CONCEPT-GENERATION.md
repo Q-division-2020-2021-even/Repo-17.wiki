@@ -39,11 +39,12 @@
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 1| 
 |-------|----------------------------------|
 |01|DC Motor is used for movement of wiping material|
-|02|Wiping material is used for wiping machine|
+|02|LED lights are used to indicate completion of process|
 |03|Sprinkler is used to apply cleaning solution on screen|
 |04|Bottle is used to store the cleaning solution|
-|05|Holder is used to hold the mobile |
-
+|05|Holder is used to stop the mobile from falling |
+|06|Wiping pads is used to wipe the screen|
+|07|It is battery driven|
 ### DESIGN 2
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%201.23.58%20PM.jpeg)
 
