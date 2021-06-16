@@ -46,23 +46,9 @@
 |06|Wiping pads is used to wipe the screen|
 |07|It is battery driven|
 ### DESIGN 2
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%201.23.58%20PM.jpeg)
-
-| Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
-|-------|----------------------------------|
-|01.|Tubes are used to store the solution|
-|02.|Grips are used to hold machine|
-|03.|Wipers used to wipe the screen|
-|04.|Vaccum rubbers which holds the mobile|
-|05.|The pinion gear connects to the steering shaft so that the gear will spin and move the rack when the steering wheel turns|
-|06.|A slider-crank is a four-bar linkage that has a crank that rotates coupled to a slider that the moves along a straight line|
-|07.|container which stores the waste particals|
-|08.|Battery which supply power to the machine|
-
-
-### DESIGN 3
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%201.23.58%20PM.jpeg)
+
 | Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
 |-------|----------------------------------|
 |01.|Wiping pads/sponges are used for cleaning the mobile|
@@ -71,6 +57,21 @@
 |04.|Stands are used for the support for the machine to be placed on the table|
 |05.|Solution droppers like sprayers or sprinklers are used to drop on the mobile|
 |06.|Things like screws and nuts and so on can be used for the attachable and detachable purpose of the wiping pads|
+
+
+
+### DESIGN 3
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/WhatsApp%20Image%202021-06-16%20at%201.23.58%20PM.jpeg)
+
+| Sl No | INTERPRETING ABOUT DESIGN MODULE 2|
+|-------|----------------------------------|
+|01.|Tubes are used to store the solution|
+|02.|Grips are used to hold machine|
+|03.|Wipers used to wipe the screen|
+|04.|Vaccum rubbers which holds the mobile|
+|05.|A slider-crank is a four-bar linkage that has a crank that rotates coupled to a slider that the moves along a straight line|
+|06.|container which stores the waste particals|
+|07.|Battery which supply power to the machine|
 
 ### DESIGN 4
 ![https://user-images.githubusercontent.com/83581341/122184557-f4fdca00-cea9-11eb-93c0-2eccc5e74b32.jpeg](https://user-images.githubusercontent.com/83581341/122184557-f4fdca00-cea9-11eb-93c0-2eccc5e74b32.jpeg)
