@@ -5,6 +5,7 @@
 ## INDICATION AND SPRINKLING  UNIT
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Screenshot%20(488).png?raw=true)
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Screenshot%20(483).png?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Screenshot%20(485).png?raw=true)
 # SUB-SYSTEM WISE FLOW CHART
 
 ## WORKING AND HOLDING UNIT:
