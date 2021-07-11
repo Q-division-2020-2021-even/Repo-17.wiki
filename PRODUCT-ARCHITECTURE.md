@@ -1,22 +1,23 @@
 ## FUNCTION CLUSTERING
 
-|WORKING AND INDICATION UNIT |HOLDING UNIT|
+|WORKING AND HOLDING UNIT |INDICATION AND SPRINKLING UNIT|
 |----------------------------|------------|
-|Wiping material|Hold mobile|
-|Applying solution on screen|Place the machine on table|
-|Movement of cleaning material|Do not destruct the screen|
-|Sense mobile phone|Attachable and detachable|
-|Indicate after completion||
-|Accept input from user||
-|User friendly||
+|Wiping material|Sense mobile phone|
+|Attachable and detachable|Indicate after completion|
+|Movement of cleaning material|Accept input from user|
+|Hold mobile|Accept input from source|
+|Place the machine on table|User friendly|
+|Do not destruct the screen|Applying solution on screen|
+|Cleansing solution||
+
 
 
 
 ## SUBSYSTEMS LIST
 |SLNO|SUBSYSTEM|
 |----|---------|
-|01|Working and indication unit|
-|02|Holding unit|
+|01|Working and holding unit|
+|02|Indication and sprinkling unit|
 
 
 ### INTERACTION BETWEEN SUB SYSTEMS
