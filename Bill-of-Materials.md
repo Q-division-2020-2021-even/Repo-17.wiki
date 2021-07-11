@@ -9,4 +9,4 @@
 |06.|Wiping solution bottle|Plastic|Centre distance is 97.937mm,|1|
 |07.|Crank 2|Aluminium|Centre distance is 100.180mm |1|
 |08.|LED|AlGaAs|It is used to indicate after the cleaning is done|1|
-|09.|
+|09.|Guide||Length is 250.000mm,Breadth is 50.200mm it is used to place the mobile|1|
