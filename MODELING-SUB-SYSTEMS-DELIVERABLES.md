@@ -34,8 +34,10 @@
 # SUB-SYSTEM WISE CIRCUIT DIAGRAM
 
 ## WORKING AND HOLDING UNIT:
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Wiping%20Machine%20Working.png?raw=true)
 
 ## INDICATION AND SPRINKLING UNIT:
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Tank%20level%20control%20system.png?raw=true)
 
 # SUB-SYSTEM WISE BILL OF MATERIAL
 
