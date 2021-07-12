@@ -8,8 +8,7 @@
 
 # FLOW CHART
 
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/FINAL.png)
-
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/FINALL.png)
 
 
 # CIRCUIT DIAGRAM
@@ -30,3 +29,5 @@
 |09|Sprinkler| Aluminium,plastic and rubber|It is used to sprinkle water on the mobile screen|1|
 |10|LED| Gallium phosphide (GaP).| Used to indicate completion of pcleaning process |1|
 |11|Stand|Steel|Used to support the bottle|1|
+|12|Ultrasonic sensor|Piezoelectric crystals|Used to detect if the mobile is present or not|1|
+|13|Buzzer|Piezoelectric material|Used to indiacte if the mobile is not preesent|1|
