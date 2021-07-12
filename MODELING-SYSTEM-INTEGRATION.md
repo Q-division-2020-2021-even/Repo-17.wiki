@@ -1,8 +1,7 @@
 #   3D MODEL
 
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Screenshot%202021-07-12%20101121.png)
 
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Screenshot%202021-07-12%20101242.png)
+
 # FLOW CHART
 
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/FINAL.png)
