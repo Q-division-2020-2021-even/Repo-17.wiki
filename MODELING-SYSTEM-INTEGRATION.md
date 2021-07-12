@@ -7,7 +7,7 @@
 
 # FLOW CHART
 
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/FINALL.png)
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/XYZ.png)
 
 
 # CIRCUIT DIAGRAM
