@@ -42,9 +42,9 @@
 |02|Crann 2| Aluminium|It is connected to motor shaft and is of 105mm length|1|
 |03|C clamp| Steel| Used to hold the DC motor|1|
 |04|Wiper|Sponge| It cleans the mobile screen| 1|
-|05|Switch||Used to make and break the circuit|1|
+|05|Switch|-|Used to make and break the circuit|1|
 |06|Battery|Lithium|Used for power supply|1|
-|07|DC motor||It is responsible for movement of wiper and is of|1|
+|07|DC motor|-|It is responsible for movement of wiper and is of|1|
 
 ## INDICATION AND SPRINKLING  UNIT:
 
