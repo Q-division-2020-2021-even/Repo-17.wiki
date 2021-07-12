@@ -52,6 +52,7 @@
 |05|Switch|-|Used to make and break the circuit|1|
 |06|Battery|Lithium|Used for power supply|1|
 |07|DC motor|-|It is responsible for movement of wiper and is of|1|
+|08|Stand|Steel|Used to support the bottle|1|
 
 ## INDICATION AND SPRINKLING  UNIT:
 
@@ -60,8 +61,8 @@
 |01|Bottle |Plastic|Used for storing cleaning solution| 1|
 |02|Sprinkler| Aluminium,plastic and rubber|It is used to sprinkle water on the mobile screen|1|
 |03|LED| Gallium phosphide (GaP).| Used to indicate completion of pcleaning process |1|
-|04|Stand|Steel|Used to support the bottle|1|
-
+|04|Ultrasonic sensor|Piezoelectric crystals|Used to detect if the mobile is present or not|1|
+|05|Buzzer|Piezoelectric material|Used to indiacte if the mobile is not preesent|1|
 
 
 
