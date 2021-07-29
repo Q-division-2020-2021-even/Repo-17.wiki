@@ -29,4 +29,6 @@
 |10|LED| Gallium phosphide (GaP).| Used to indicate completion of pcleaning process |1|
 |11|Stand|Steel|Used to support the bottle|1|
 |12|Ultrasonic sensor|Piezoelectric crystals|Used to detect if the mobile is present or not|1|
-|13|Buzzer|Piezoelectric material|Used to indiacte if the mobile is not preesent|1|
+|13|Submesrible pump|Steel|Used to pump water to sprinkler|1|
+
+
