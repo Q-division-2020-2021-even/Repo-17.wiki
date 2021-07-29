@@ -62,7 +62,7 @@
 |02|Sprinkler| Aluminium,plastic and rubber|It is used to sprinkle water on the mobile screen|1|
 |03|LED| Gallium phosphide (GaP).| Used to indicate completion of pcleaning process |1|
 |04|Ultrasonic sensor|Piezoelectric crystals|Used to detect if the mobile is present or not|1|
-|05|Buzzer|Piezoelectric material|Used to indiacte if the mobile is not preesent|1|
+|05|Submesrible pump|Steel|Used to pump water to sprinkler|1|
 
 
 
