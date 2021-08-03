@@ -9,7 +9,7 @@
 ![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/FINAL%20(2).png)
 
 # CIRCUIT DIAGRAM
-![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/Wiping%20Machine%20Integrated%20(1).png?raw=true)
+![](https://github.com/Q-division-2020-2021-even/Repo-17/blob/main/CIRCUIT.jpg)
 
 
 # BILL OF MATERIAL
