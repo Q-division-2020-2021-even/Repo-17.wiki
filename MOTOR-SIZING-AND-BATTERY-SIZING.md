@@ -24,17 +24,17 @@ For the above torque the rated rpm at 12V would be 150 rpm
 
 |SLNO|OBJECT|QUANTITY|VOLTAGE| CURRENT|
 |----|------|--------|-------|--------|
-|01|DC Motor|2|12V|600mA|
+|01|DC Motor|1|12V|300mA|
 |02|Arduino UNO|1|5V|100mA|
 
 Factor Of Safety(FOS)=1.2
 |CURRENT * FOS|
 |-------------|
-|600*1.2=720mA|
+|600*1.2=360mA|
 |100 X 1.2=120mA|
 
 ### The total power required:-
-12V-720mA
+12V-360mA
 
 5V-120mA
  
@@ -42,7 +42,7 @@ Factor Of Safety(FOS)=1.2
 Battery runtime= 5 hours
 |VOLTAGE|AMPERE-HOURS|
 |-------|------------|
-|12|3.6Ahr|
+|12|1.8Ahr|
 |5|0.6Ahr|
 
 
